@@ -1,0 +1,23 @@
+@use "_variables.scss" as *;
+
+.cta {
+    background-color: $light;
+    padding: 60px 0;
+    margin-top: 50px;
+    text-align: center;
+
+    @media (max-width: $breakpoint-md) {
+        margin-top: 40px;
+    }
+
+    h2 {
+        margin-bottom: 32px;
+    }
+
+    button_primary-xl {
+        display: flex;
+        text-align: center;
+        margin: 0 auto;
+        gap: 8px;
+    }
+}
